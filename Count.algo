@@ -1,0 +1,9 @@
+variables:
+    N : integer
+
+
+
+Begin N
+Write N
+
+End
